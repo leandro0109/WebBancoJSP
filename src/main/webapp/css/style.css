@@ -1,0 +1,252 @@
+/* Limitar o site a 1024px */
+.wrapper {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+/* Estilo base */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f6fa;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* NAV COM FUNDO GLOBAL */
+nav {
+    background: #34495e; /* fundo ocupa a largura total da página */
+}
+
+/* Listas centradas dentro do wrapper */
+nav ul {
+    display: flex;
+    justify-content: center; /* <-- centra a lista */
+    gap: 20px;               /* espaço entre itens */
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    display: block;
+}
+
+nav a:hover {
+    background: #2c3e50;
+}
+
+/* MAIN + ASIDE */
+.layout {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+main {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+}
+
+/* Secções do main */
+section {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+    .layout {
+        flex-direction: column;
+    }
+}
+
+input, button {
+    padding: 8px;
+    width: 100%;
+    max-width: 300px;
+}
+
+button {
+    background: #34495e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2c3e50;
+}
+
+.error {
+    background: #ffe6e6;
+    border: 1px solid #e74c3c;
+    color: #c0392b;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* TABELAS */
+/* =========================
+   TABELAS (EMPRESARIAL)
+========================= */
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+.table th,
+.table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.table th {
+    background: #f4f6f8;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.table tr:hover {
+    background: #f9fafb;
+}
+
+/* =========================
+   BOTÕES (SOFT / BUSINESS)
+========================= */
+
+.btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+/* Editar */
+.btn-edit {
+    background: #ecf3fb;
+    color: #2c3e50;
+    border-color: #d6e4f0;
+}
+
+.btn-edit:hover {
+    background: #dbe9f6;
+}
+
+/* Apagar */
+.btn-delete {
+    background: #fbecec;
+    color: #8b2c2c;
+    border-color: #f0d6d6;
+}
+
+.btn-delete:hover {
+    background: #f6dcdc;
+}
+
+/* Botões de formulário */
+button {
+    background: #34495e;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2c3e50;
+}
+
+/* Links secundários */
+form a {
+    margin-left: 10px;
+    color: #34495e;
+    text-decoration: none;
+}
+
+form a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    padding: 20px;
+    flex: 1;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #34495e;
+    font-weight: 600;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+    .dashboard-cards {
+        flex-direction: column;
+    }
+}
