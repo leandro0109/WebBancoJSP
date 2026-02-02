@@ -42,7 +42,6 @@ public class UtilizadorService {
 		for(byte b : hash) {
 			hex.append(String.format("%02x", b));
 		}
-		
 		return hex.toString();
 	}
 	
@@ -52,9 +51,8 @@ public class UtilizadorService {
 		return dao.listar();
 	}
 	
-	// CRIAR UTILIZADOR
+	// INSERIR NOVO UTILIZADOR
 	public void criarUtilizador(Utilizador u) throws Exception {
-		u.setSenha(gerarHash(u.getSenha()));
 		dao.inserir(u);
 	}
 	

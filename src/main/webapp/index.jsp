@@ -40,7 +40,7 @@
     <label>Utilizador</label><br>
     <input type="text" name="nome" required><br><br>
     <label>Senha</label><br>
-    <input type="text" name="senha" required><br><br>
+    <input type="password" name="senha" required><br><br>
     <button type="submit">Entrar</button>
 </form>
         </section>
@@ -53,7 +53,6 @@
 
     <aside>
         <h3>Área reservada</h3>
-        <p><a href="<%= request.getContextPath() %>/login">Entrar</a></p>
     </aside>
 
 </div>

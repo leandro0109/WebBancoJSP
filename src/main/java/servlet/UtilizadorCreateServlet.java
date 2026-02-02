@@ -18,6 +18,7 @@ public class UtilizadorCreateServlet extends HttpServlet {
 	@Override
 	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		
+		// CRIAR NOVO UTILIZADOR
 		try{
 			Utilizador u = new Utilizador();
 			u.setNome(req.getParameter("nome"));

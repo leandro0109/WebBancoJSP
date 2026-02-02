@@ -50,7 +50,7 @@
 	<p>
 	<label>Senha</label>
 	<br>
-	<input type ="text" name = "senha" required>
+	<input type ="password" name = "senha" required>
 	<p>
 	<label>Nivel Acesso</label>
 	<br>

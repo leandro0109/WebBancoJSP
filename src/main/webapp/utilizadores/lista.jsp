@@ -18,7 +18,7 @@ if (session == null || session.getAttribute("utilizador") == null) {
 <meta charset="UTF-8">
 <title>Dashboard</title>
 <link rel="stylesheet"
-	href="${pageContext.request.contextPath}/css/style.css">
+	href="${pageContext.request.contextPath}/css/styleutilizadores.css">
 </head>
 <body>
 
@@ -70,7 +70,8 @@ if (session == null || session.getAttribute("utilizador") == null) {
 							<td><a class="btn btn-edit"
 								href="${pageContext.request.contextPath }/utilizadores/editar?id=${u.id}">Editar</a></td>
 							<td><a class="btn btn-edit"
-								href="${pageContext.request.contextPath }/utilizadores/apagar?id=${u.id}">Apagar</a></td>
+								href="${pageContext.request.contextPath }/utilizadores/apagar?id=${u.id}"
+								onclick="return confirm('Tem certeza que deseja apagar este utilizador?');">Apagar</a></td>
 						</tr>
 					</c:forEach>
 				</table>
