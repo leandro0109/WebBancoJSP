@@ -67,17 +67,18 @@ public class UtilizadorDAO {
 	// ATUALIZAR 
 	public void atualizar(Utilizador u) throws SQLException {
 		
-		String sql = "UPDATE utilizadores SET nome=?, senha=?, nivel_acesso=? WHERE idUtilizador=?";
-		
+		String sql = "UPDATE utilizadores SET nome=?, senha=?, nivel=? WHERE idUtilizador=?";
+
 		try(PreparedStatement stmt = conn.prepareStatement(sql)){
 			stmt.setString(1, u.getNome());
 			stmt.setString(2, u.getSenha());
 			stmt.setString(3, u.getNivel());
 			stmt.setInt(4, u.getId());
+			stmt.executeUpdate();
 		}
 	}
 	
-	// Buscar ID
+	// BUSCAR ID
 	public Utilizador buscarPorId(int id) throws SQLException {
 		
 		String sql = "SELECT * FROM utilizadores where idUtilizador=?";
